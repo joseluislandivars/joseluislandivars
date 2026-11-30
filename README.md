@@ -14,6 +14,7 @@ I build tools that turn UAV imagery into decision-ready data for crop research: 
 | Tool | What it does |
 |---|---|
 | [metashape-uav-orthomosaic](https://github.com/joseluislandivars/metashape-uav-orthomosaic) | Agisoft Metashape pipeline: UAV RGB images to orthomosaic, DSM and report, with a GCP checkpoint |
+| [Nadir](https://nadir.apps.grok.bot) ([repo](https://github.com/joseluislandivars/nadir-imagery-discovery)) | Global satellite/aerial imagery discovery: search STAC catalogs like Sentinel-2 and Landsat by area, date and cloud cover |
 
 *More tools coming soon.*
 
