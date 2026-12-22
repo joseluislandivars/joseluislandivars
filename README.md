@@ -4,18 +4,18 @@ I’m **Jose L. Landivar Scott**, a Senior Research Associate at **Texas A&M Agr
 
 ## [Field Tools](https://joseluislandivars.github.io/field-tools/)
 
-All four tools are available in English, Spanish and Portuguese. Select a tool’s name for its methods, examples and citation.
+All four tools are available in **English, Spanish and Portuguese**. Open a tool’s repository for methods, examples and citation details.
 
 | Tool | What you can do | Get started |
 | --- | --- | --- |
-| [**Nadir**](https://github.com/joseluislandivars/nadir) | Find satellite and aerial imagery by location, date and cloud cover. Preview scenes before downloading. | [Open in browser](https://nadir.apps.grok.bot/) |
-| [**FieldYield**](https://github.com/joseluislandivars/fieldyield) | Estimate yield from Sentinel-2 imagery and past harvests using Canopy Cover, ExG, GNDVI, MTCI or NDVI. | [Open in browser](https://fieldyield.apps.grok.bot/) |
-| [**Parcel**](https://github.com/joseluislandivars/parcel) | Realign plot boundaries on each drone orthomosaic when georeferencing shifts would place measurements in the wrong plot. | [Download ZIP](https://github.com/joseluislandivars/parcel/archive/refs/heads/main.zip) |
-| [**Plot**](https://github.com/joseluislandivars/plot) | Measure canopy length, width, area and green cover for each plot from an RGB orthomosaic and a canopy height model. | [Download ZIP](https://github.com/joseluislandivars/plot/archive/refs/heads/main.zip) |
+| [**Nadir**](https://github.com/joseluislandivars/nadir) | Compare satellite and aerial imagery by date, resolution and cloud cover. Draw or upload a boundary to download just your area. | [Open in browser](https://nadir.apps.grok.bot/) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-nadir) |
+| [**FieldYield**](https://github.com/joseluislandivars/fieldyield) | Estimate yield during the growing season using Sentinel-2 imagery and past harvests from the same field and crop. | [Open in browser](https://fieldyield.apps.grok.bot/) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-fieldyield) |
+| [**Parcel**](https://github.com/joseluislandivars/parcel) | Realign plot boundaries on each drone orthomosaic to correct shifts between flights and improve phenotyping accuracy. | [Download ZIP](https://github.com/joseluislandivars/parcel/archive/refs/heads/main.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-parcel) |
+| [**Plot**](https://github.com/joseluislandivars/plot) | Measure canopy length, width, area and green cover per plot using an RGB orthomosaic and a canopy height model. | [Download ZIP](https://github.com/joseluislandivars/plot/archive/refs/heads/main.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-plot) |
 
-**Parcel and Plot** run locally on macOS and Windows. Follow the [local setup instructions](https://joseluislandivars.github.io/field-tools/#setup), then choose **Load sample field** to try either tool.
+**FieldYield** has been tested only on cotton. Other crops are experimental. If harvest records are missing, you can use Texas NASS statewide averages for cotton lint, corn, soybean, sorghum or winter wheat as a rough guide.
 
-**FieldYield** has been tested only on cotton. The Texas NASS and Driscoll Field defaults are cotton lint yields. To explore another crop, enter your own yields for each previous season of that crop and check the estimate against a known harvest.
+**Parcel and Plot** [run locally on macOS and Windows](https://joseluislandivars.github.io/field-tools/#setup). Your files stay on your computer. Both tools suggest settings from your files and let you switch between feet and metres.
 
 These four tools are personal projects and are not affiliated with or endorsed by Texas A&M AgriLife Research.
 
@@ -23,6 +23,6 @@ These four tools are personal projects and are not affiliated with or endorsed b
 
 I study high-throughput phenotyping, photogrammetry, yield prediction and digital twins for crops including cotton, rice, peanut and wheat. My [Agisoft Metashape workflow](https://github.com/joseluislandivars/metashape-uav-orthomosaic) turns drone photos into orthomosaics, digital surface models and reports.
 
-If you use a tool in your research, please cite the version you used. Each Field Tools repository has a **How to cite** section.
+If you use a tool in your research, please cite the version you used.
 
 [ORCID](https://orcid.org/0000-0002-6327-6093) · [Google Scholar](https://scholar.google.com/citations?user=h1vCfJcAAAAJ) · [LinkedIn](https://www.linkedin.com/in/jose-luis-landivar/)
