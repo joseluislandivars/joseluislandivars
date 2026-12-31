@@ -21,10 +21,10 @@ All six tools are available in **English, Spanish and Portuguese**. Select an ap
 
 | Tool | What you can do | Get started |
 | --- | --- | --- |
-| [**Trace**](https://github.com/joseluislandivars/trace) | Draw trial boundaries and divide them into plots or rows on an RGB orthomosaic. | [Download v1.2.6 ZIP](https://github.com/joseluislandivars/trace/releases/download/v1.2.6/trace-1.2.6.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-trace) |
-| [**Parcel**](https://github.com/joseluislandivars/parcel) | Recenter plot boundaries on each flight and review individual shifts. | [Download v1.2.8 ZIP](https://github.com/joseluislandivars/parcel/releases/download/v1.2.8/parcel-1.2.8.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-parcel) |
-| [**Ground**](https://github.com/joseluislandivars/ground) | Review ground points on a drone surface model and export terrain and canopy height models. | [Download v1.2.7 ZIP](https://github.com/joseluislandivars/ground/releases/download/v1.2.7/ground-1.2.7.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-ground) |
-| [**Plot**](https://github.com/joseluislandivars/plot) | Measure canopy length, width, area and green cover per plot using an RGB orthomosaic and a canopy height model. | [Download v1.2.7 ZIP](https://github.com/joseluislandivars/plot/releases/download/v1.2.7/plot-1.2.7.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-plot) |
+| [**Trace**](https://github.com/joseluislandivars/trace) | Draw trial boundaries and divide them into plots or rows on an RGB orthomosaic. | [Download v1.2.7 ZIP](https://github.com/joseluislandivars/trace/releases/download/v1.2.7/trace-1.2.7.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-trace) |
+| [**Parcel**](https://github.com/joseluislandivars/parcel) | Recenter plot boundaries on each flight and review individual shifts. | [Download v1.3.1 ZIP](https://github.com/joseluislandivars/parcel/releases/download/v1.3.1/parcel-1.3.1.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-parcel) |
+| [**Ground**](https://github.com/joseluislandivars/ground) | Review ground points on a drone surface model and export terrain and canopy height models. | [Download v1.2.8 ZIP](https://github.com/joseluislandivars/ground/releases/download/v1.2.8/ground-1.2.8.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-ground) |
+| [**Plot**](https://github.com/joseluislandivars/plot) | Measure canopy length, width, area and green cover per plot using an RGB orthomosaic and a canopy height model. | [Download v1.2.8 ZIP](https://github.com/joseluislandivars/plot/releases/download/v1.2.8/plot-1.2.8.zip) · [Watch video](https://joseluislandivars.github.io/field-tools/#watch-plot) |
 
 These six tools are personal projects and are not affiliated with or endorsed by Texas A&M AgriLife Research.
 
